@@ -1,0 +1,6 @@
+# Disallow indexing of customer/admin pages
+User-agent: *
+Disallow: /admin/
+Disallow: /app/
+Disallow: /api/
+Allow: /
